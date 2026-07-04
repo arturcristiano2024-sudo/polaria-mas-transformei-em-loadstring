@@ -1,1 +1,0 @@
-# polaria-mas-transformei-em-loadstring
